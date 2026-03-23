@@ -50,13 +50,6 @@ The project utilizes a simple yet effective mechanism for theme management:
 
 ---
 
-## ✍️ Author
-
-**Theekshana**
-- [Professional Portfolio](#)
-- [GitHub Profile](#)
-
----
 
 ## 📄 License
 
